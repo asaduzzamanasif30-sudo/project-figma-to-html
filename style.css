@@ -9,7 +9,7 @@ header{
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 25px 40px;
+    padding: 25px 12%;
     background-color: #0d0f10;
 }
 header a{
@@ -315,7 +315,7 @@ footer .left .footer-itams{
     grid-template-columns: 1fr 1fr 1fr;
 }
 footer{
-    padding: 25px 40px;
+    padding: 40px 12%;
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -400,11 +400,12 @@ footer .left h2{
     }
     .science-container .science-left img{
     height: 230px;
-    margin-top: -130px;
+    margin-top: 0px;
     margin-left: 40px;
     }
     .science-container .science-left h2{
         font-size: 85px ;
+        display: none;
     }
     .science-container .science-left div {
     width: 55%;
