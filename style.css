@@ -401,12 +401,15 @@ footer .left h2{
     .science-container .science-left img{
     height: 230px;
     margin-top: -130px;
-    margin-left: 30px;
+    margin-left: 40px;
+    }
+    .science-container .science-left h2{
+        font-size: 85px ;
     }
     .science-container .science-left div {
-    width: 40%;
+    width: 55%;
     padding: 20px;
-    margin-left: 60px;
+    margin-left: 90px;
     transform: translateY(-50%);
     }
     .science-container{
