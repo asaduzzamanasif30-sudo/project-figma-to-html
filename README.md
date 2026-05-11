@@ -5,13 +5,14 @@ A high-performance, pixel-perfect **Figma to HTML** conversion project. This lan
 ---
 
 ## 📸 Project Preview
-<img width="1920" height="3502" alt="image" src="https://github.com/user-attachments/assets/dbbc9f65-855d-422a-bc9b-1f5fa50e8cfc" />
+<img width="1920" height="3502" alt="image" src="https://github.com/user-attachments/assets/2331678a-b6aa-4561-9cbc-96f20da16e92" />
+
 
 
 ---
 
 ## 🚀 Live Demo
-🔗 [View Live Website](PASTE_YOUR_LIVE_LINK_HERE)
+🔗 https://asaduzzamanasif30-sudo.github.io/project-figma-to-html/
 
 ---
 
